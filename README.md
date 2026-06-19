@@ -1,6 +1,10 @@
 # JMC HRIS — Backend (Express + MariaDB)
 
-REST API for the JMC HRIS technical test. Built with **Express** using a
+REST API for the JMC HRIS (Sistem Informasi Mini Kepegawaian). The companion
+frontend lives in the `fe-hris-jmc` repo (Nuxt 4 + Tabler) and consumes this API
+at `http://localhost:4000/api`.
+
+Built with **Express** using a
 **Model → Service → Controller** layering, **MariaDB/MySQL** via `mysql2` with
 parameterized queries, **JWT** auth, **bcrypt** password hashing, email **OTP**,
 a server-rendered **captcha**, RBAC, activity logging, Excel/PDF export, and
